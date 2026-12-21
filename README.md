@@ -313,7 +313,7 @@ Metadata uses a simple data envelope:
 ```json
 {
   "data": {
-    "apiVersion": "2.0.3",
+    "apiVersion": "2.0.4",
     "datasetVersion": "2025",
     "lastUpdated": "2026-05-21"
   }
